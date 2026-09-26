@@ -3,7 +3,7 @@ From an empty inventory to your first cheese cake. Each step links to a page wit
 ## 1. Get a Wooden Bucket
 Craft a **Wooden Bucket**: 3 wooden slabs in a U shape with an iron nugget in the middle. See [Wooden Bucket](Wooden-Bucket).
 
-<!-- IMAGE: wooden bucket recipe -->
+<p align="center"><img src="images/wooden-bucket/wooden-bucket-recipe.png" alt="Wooden Bucket recipe: wooden slabs in slots 4, 6 and 8, an iron nugget in slot 5"></p>
 
 ## 2. Milk an animal
 Right click a **cow**, **goat** or **mooshroom** with the empty wooden bucket. You get a **Wooden Milk Bucket**.
@@ -12,7 +12,9 @@ Each animal can be milked with the wooden bucket **once per Minecraft day**. Try
 ## 3. Build a Curdling Vat
 Craft a **Curdling Vat** from 7 bricks (a bucket shape), or a **Nether Curdling Vat** from 7 nether bricks. Place it on a solid block.
 
-<!-- IMAGE: curdling vat recipe and the placed vat -->
+<p align="center"><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
+
+<!-- IMAGE: the placed vat -->
 
 ## 4. Fill it and stir
 1. Pour **3 wooden buckets of milk** into the vat (one layer each).
@@ -30,7 +32,9 @@ The vat starts to bubble. Cooking takes **3 to 6 minutes**. If the heat goes awa
 ## 6. Scoop the curds
 When the bubbling stops and the vat shows the finished curds, click it with an empty **Cheese Form** (3 iron nuggets over 3 wooden slabs). The form fills up and the vat is empty again.
 
-<!-- IMAGE: cheese form recipe, filled form -->
+<p align="center"><img src="images/cheese-making/cheese-form-recipe.png" alt="Cheese Form recipe: iron nuggets in slots 1, 2 and 3, wooden slabs in slots 4, 5 and 6"></p>
+
+<!-- IMAGE: filled form -->
 
 ## 7. Let it age
 Click a solid block with the **Filled Cheese Form** to set the young cheese down. Then leave it alone:

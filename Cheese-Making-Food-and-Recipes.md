@@ -3,21 +3,27 @@ Slots are counted 1 to 9, left to right, top to bottom. Shaped recipes can be pl
 
 Recipes show up in your **recipe book** as you go: a Curdling Vat once you have a brick, a Cheese Form once you have a vat, cheese cakes once you have a piece of cheese, and so on.
 
-<!-- IMAGE: one picture per recipe -->
+<p align="center"><b>Curdling Vat</b><br><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
 
-| Result | Recipe |
-|---|---|
-| **Curdling Vat** | bricks in slots 1, 3, 4, 6, 7, 8, 9 |
-| **Nether Curdling Vat** | nether bricks in slots 1, 3, 4, 6, 7, 8, 9 |
-| **Cheese Form** | iron nuggets in 1, 2, 3; wooden slabs in 4, 5, 6 |
-| **4 Cheese** | 1 Cheese Wheel (shapeless) |
-| **4 Cheese Cake Slices** | 1 Cheese Cake (shapeless) |
-| **4 Sweet Berry Cheese Cake Slices** | 1 Sweet Berry Cheese Cake (shapeless) |
-| **4 Glow Berry Cheese Cake Slices** | 1 Glow Berry Cheese Cake (shapeless) |
-| **Cheese Cake** | sugar in 1, 2, 3; cheese in 4, 5, 6; wheat in 7, 8, 9 |
-| **Sweet Berry Cheese Cake** | sweet berries in 1 and 3, sugar in 2; cheese in 4, 5, 6; wheat in 7, 8, 9 |
-| **Glow Berry Cheese Cake** | glow berries in 1 and 3, sugar in 2; cheese in 4, 5, 6; wheat in 7, 8, 9 |
-| **Wooden Bucket** *(Wooden Bucket mod)* | wooden slabs in 4, 6, 8; iron nugget in 5 |
+<p align="center"><b>Nether Curdling Vat</b><br><img src="images/cheese-making/nether-curdling-vat-recipe.png" alt="Nether Curdling Vat recipe: nether bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
+
+<p align="center"><b>Cheese Form</b><br><img src="images/cheese-making/cheese-form-recipe.png" alt="Cheese Form recipe: iron nuggets in slots 1, 2 and 3, wooden slabs in slots 4, 5 and 6"></p>
+
+<p align="center"><b>4 Cheese</b><br><img src="images/cheese-making/cheese-recipe.png" alt="4 Cheese from 1 Cheese Wheel"></p>
+
+<p align="center"><b>Cheese Cake</b><br><img src="images/cheese-making/cheese-cake-recipe.png" alt="Cheese Cake recipe: sugar in the top row, cheese in the middle row, wheat in the bottom row"></p>
+
+<p align="center"><b>Sweet Berry Cheese Cake</b><br><img src="images/cheese-making/sweet-berry-cheese-cake-recipe.png" alt="Sweet Berry Cheese Cake recipe: sweet berries, sugar, sweet berries in the top row, cheese in the middle row, wheat in the bottom row"></p>
+
+<p align="center"><b>Glow Berry Cheese Cake</b><br><img src="images/cheese-making/glow-berry-cheese-cake-recipe.png" alt="Glow Berry Cheese Cake recipe: glow berries, sugar, glow berries in the top row, cheese in the middle row, wheat in the bottom row"></p>
+
+<p align="center"><b>4 Cheese Cake Slices</b><br><img src="images/cheese-making/cheese-cake-slice-recipe.png" alt="4 Cheese Cake Slices from 1 Cheese Cake"></p>
+
+<p align="center"><b>4 Sweet Berry Cheese Cake Slices</b><br><img src="images/cheese-making/sweet-berry-cheese-cake-slice-recipe.png" alt="4 Sweet Berry Cheese Cake Slices from 1 Sweet Berry Cheese Cake"></p>
+
+<p align="center"><b>4 Glow Berry Cheese Cake Slices</b><br><img src="images/cheese-making/glow-berry-cheese-cake-slice-recipe.png" alt="4 Glow Berry Cheese Cake Slices from 1 Glow Berry Cheese Cake"></p>
+
+<p align="center"><b>Wooden Bucket <i>(Wooden Bucket mod)</i></b><br><img src="images/wooden-bucket/wooden-bucket-recipe.png" alt="Wooden Bucket recipe: wooden slabs in slots 4, 6 and 8, an iron nugget in slot 5"></p>
 
 Things you don't craft:
 - **Filled Cheese Form**: scoop finished curds from a [Curdling Vat](Cheese-Making-Curdling-Vat).

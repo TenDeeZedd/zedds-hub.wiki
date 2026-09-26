@@ -3,6 +3,8 @@
 - Click a **finished** [Curdling Vat](Cheese-Making-Curdling-Vat) with it to get a **Filled Cheese Form** (does not stack).
 - Click a solid block with the Filled Cheese Form to set down a **young cheese**. The form comes back empty.
 
+<p align="center"><img src="images/cheese-making/cheese-form-recipe.png" alt="Cheese Form recipe: iron nuggets in slots 1, 2 and 3, wooden slabs in slots 4, 5 and 6"></p>
+
 <!-- IMAGE: empty and filled form -->
 
 ## Aging
@@ -34,5 +36,7 @@ A ripe wheel no longer changes.
 - **Breaking:** a whole wheel drops itself, however it is broken. A cut wheel drops nothing.
 - **Crafting:** a Cheese Wheel in the crafting grid gives **4 Cheese**.
 - A Cheese Wheel item stacks to 16 and can be placed again.
+
+<p align="center"><img src="images/cheese-making/cheese-recipe.png" alt="4 Cheese from 1 Cheese Wheel"></p>
 
 <!-- IMAGE: a wheel with a missing quarter -->

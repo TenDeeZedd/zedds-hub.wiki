@@ -8,12 +8,17 @@ Three cheese cakes, all made from **Cheese** and eaten slice by slice.
 | **Sweet Berry Cheese Cake** | sweet berries, sugar, sweet berries / 3 cheese / 3 wheat | Sweet Berry Cheese Cake Slice |
 | **Glow Berry Cheese Cake** | glow berries, sugar, glow berries / 3 cheese / 3 wheat | Glow Berry Cheese Cake Slice |
 
-<!-- IMAGE: the three recipes -->
+<p align="center"><img src="images/cheese-making/cheese-cake-recipe.png" alt="Cheese Cake recipe: sugar in the top row, cheese in the middle row, wheat in the bottom row"></p>
+<p align="center"><img src="images/cheese-making/sweet-berry-cheese-cake-recipe.png" alt="Sweet Berry Cheese Cake recipe: sweet berries, sugar, sweet berries in the top row, cheese in the middle row, wheat in the bottom row"></p>
+<p align="center"><img src="images/cheese-making/glow-berry-cheese-cake-recipe.png" alt="Glow Berry Cheese Cake recipe: glow berries, sugar, glow berries in the top row, cheese in the middle row, wheat in the bottom row"></p>
 
 ## Using a cake
 - Place it on a **solid block**.
 - Cut it with an **axe or a sword**: each quarter you click drops a **slice** you can eat. A whole cake is 4 slices.
-- Or put a **whole cake** in the crafting grid to get all **4 slices** at once.
+- Or put a **whole cake** in the crafting grid to get all **4 slices** at once:
+
+<p align="center"><img src="images/cheese-making/cheese-cake-slice-recipe.png" alt="4 Cheese Cake Slices from 1 Cheese Cake"></p>
+
 - Sneak + right click with an **empty hand** takes a **whole** cake back into your inventory.
 - A cake is delicate: breaking it gives **nothing**, unless it is still whole and you use a tool with **Silk Touch**.
 - Water washes it away, and it breaks if the block under it disappears.

@@ -9,7 +9,7 @@
 
 A full bucket in the crafting grid on its own gives the empty bucket back.
 
-<!-- IMAGE: recipe -->
+<p align="center"><img src="images/wooden-bucket/wooden-bucket-recipe.png" alt="Wooden Bucket recipe: wooden slabs in slots 4, 6 and 8, an iron nugget in slot 5"></p>
 
 ## Water
 - Right click a **water source** to fill it, right click again to pour the water out, like a vanilla bucket.

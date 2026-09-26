@@ -7,7 +7,8 @@ The **Curdling Vat** is a ceramic vat where milk turns into cheese curds. It com
 - **Nether Curdling Vat:** the same with nether bricks.
 - It needs a **solid block** under it and faces you when placed. If the block under it disappears, the vat breaks.
 
-<!-- IMAGE: both recipes -->
+<p align="center"><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
+<p align="center"><img src="images/cheese-making/nether-curdling-vat-recipe.png" alt="Nether Curdling Vat recipe: nether bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
 
 ## Making curds
 | Step | What to do | Notes |
