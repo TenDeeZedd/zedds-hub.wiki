@@ -1,6 +1,6 @@
 The mod has its own advancement tab, **Zedd's: Cheese Making**. The main line follows cheese making step by step, so the tab works as a guide: each description hints at what to do next.
 
-<!-- IMAGE: the advancement tab -->
+<p align="center"><img src="images/cheese-making/advancements.png" alt="The Zedd's: Cheese Making advancement tab"></p>
 
 ## Main line
 | Advancement | How to get it |

@@ -25,6 +25,8 @@
 
 The full walkthrough is on **[Getting Started](Cheese-Making-Getting-Started)**.
 
+<p align="center"><img src="images/cheese-making/cellar-screen2.png" alt="A cheese workshop: brick and nether brick curdling vats over lava, wooden buckets and a cheese wheel"></p>
+
 ## Good to know
 - The mod is built for immersion: most steps have no GUI and no tooltip. When something does not react, the step is simply not possible right now (a full vat, a missing ingredient...).
 - Almost everything can be tweaked with datapacks: heat and cold sources, what curdles the milk, what waxes a cheese, how long aging takes. See **[Datapacks & Tags](Cheese-Making-Datapacks-and-Tags)**.

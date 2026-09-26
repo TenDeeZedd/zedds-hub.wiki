@@ -1,6 +1,6 @@
 Where there is cheese, there are **mice**. A mouse sneaks into your cellar and nibbles at your ripe cheese wheels, a quarter at a time. Cats are your best friends here.
 
-<!-- IMAGE: a brown, a gray and a white mouse -->
+<table align="center"><tr><td align="center"><img src="images/cheese-making/mouse-brown-render.png" width="200" alt="Brown mouse"><br>Brown mouse</td><td align="center"><img src="images/cheese-making/mouse-gray-render.png" width="200" alt="Gray mouse"><br>Gray mouse</td><td align="center"><img src="images/cheese-making/mouse-white-render.png" width="200" alt="White mouse (rare)"><br>White mouse (rare)</td></tr></table>
 
 ## The mouse
 - Small and quick, **2 hits** with your fist are enough.
@@ -22,7 +22,7 @@ Where there is cheese, there are **mice**. A mouse sneaks into your cellar and n
 - A **wild (untamed) cat** or an **ocelot** hunts mice. It sneaks up slowly and then pounces.
 - A **tamed cat** does not hunt, but mice keep well away from it. A tamed cat sitting in your cellar is the best guard your cheese can have.
 
-<!-- IMAGE: a cat sitting in a cheese cellar -->
+<p align="center"><img src="images/cheese-making/guarding-cat.png" width="300" alt="A tamed cat guarding a cheese cellar"></p>
 
 ## Befriending a mouse
 Hold a piece of **Cheese** and stand still: a mouse slowly comes closer. Move too fast and it bolts.

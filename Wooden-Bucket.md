@@ -32,7 +32,7 @@ A wooden bucket can't hold lava: it **burns up** with a puff of smoke, in your h
 - **Rain** slowly fills an empty bucket standing under the open sky.
 - Breaking a placed bucket drops the **empty** bucket.
 
-<!-- IMAGE: a few placed buckets, one at an angle -->
+<p align="center"><img src="images/wooden-bucket/angle-wooden-bucket-render.png" width="240" alt="A wooden bucket set down at an angle"></p>
 
 ## Config
 `config/zedds_woodenbucket-common.toml`, or in game: **Mods** → **Zedd's: Wooden Bucket** → **Config**.

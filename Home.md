@@ -2,7 +2,7 @@ Welcome to **Zedd's Hub**, the wiki of Zedd's mods for Minecraft (NeoForge).
 
 Zedd's mods are about doing things with your own hands, right in the world: milking a cow into a wooden bucket, stirring a vat of milk, carrying a fresh cheese down to a dark cellar and waiting for it to ripen. No magic machines and no crafting-grid shortcuts for the fun parts.
 
-<!-- IMAGE: a cheese cellar with aging cheeses, a curdling vat and a cat -->
+<p align="center"><img src="images/cheese-making/cellar-screen1.png" alt="A dark cheese cellar lit by candles: cheeses aging on shelves, guarded by a cat"></p>
 
 ## The mods
 
