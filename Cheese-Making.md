@@ -1,6 +1,6 @@
 **Zedd's: Cheese Making** turns cheese into a small craft of its own. You milk the animals, curdle the milk in a vat over a fire, press the curds into a form and let the cheese ripen in a dark, cool cellar. Everything happens in the world: you pour, stir, carry and slice by hand.
 
-![Zedd's: Cheese Making](images/cheese-making/cheese-making-banner.png)
+<p align="center"><img src="images/cheese-making/cheese-making-banner.png" alt="Zedd's: Cheese Making"></p>
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
