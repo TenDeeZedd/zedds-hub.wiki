@@ -22,9 +22,8 @@ A wooden bucket can't hold lava: it **burns up** with a puff of smoke, in your h
 ## Milking
 - Right click a grown **cow**, **goat** or **mooshroom** with an empty wooden bucket to get a **Wooden Milk Bucket**.
 - Each animal can be milked with the wooden bucket **once per Minecraft day**. If you try too early, it lets you know it's not happy.
-- Milk in a wooden bucket can't be drunk or poured out. It is for making cheese.
+- Nothing in a wooden bucket can be drunk: it is for carrying liquids, not for drinking them. Milk can't be poured out either.
 - The vanilla bucket milks as usual (see Config below).
-- Dispensers do not milk animals.
 
 ## Setting it down
 - **Sneak + right click** a block to set the bucket down as a decoration, water or milk included. It turns in 8 directions, so it can stand at an angle too.
