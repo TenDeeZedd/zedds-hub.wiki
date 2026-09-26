@@ -13,6 +13,7 @@ Three cheese cakes, all made from **Cheese** and eaten slice by slice.
 ## Using a cake
 - Place it on a **solid block**.
 - Cut it with an **axe or a sword**: each quarter you click drops a **slice** you can eat. A whole cake is 4 slices.
+- Or put a **whole cake** in the crafting grid to get all **4 slices** at once.
 - Sneak + right click with an **empty hand** takes a **whole** cake back into your inventory.
 - A cake is delicate: breaking it gives **nothing**, unless it is still whole and you use a tool with **Silk Touch**.
 - Water washes it away, and it breaks if the block under it disappears.
