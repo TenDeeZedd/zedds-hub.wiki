@@ -1,0 +1,46 @@
+**Zedd's: Wooden Bucket** adds a simple wooden bucket for water and milk.
+
+> **You don't need to install it.** The Wooden Bucket is a small shared mod that comes **bundled inside other Zedd's mods** (currently [Zedd's: Cheese Making](Cheese-Making)). It shows up in your mod list as its own mod, but it is already in the jar of the mod you downloaded. With several Zedd's mods installed, the game loads just one copy, so there is always only one wooden bucket.
+
+<!-- IMAGE: empty, water and milk wooden bucket -->
+
+## Crafting
+**Wooden Bucket:** wooden slabs in slots 4, 6 and 8, an iron nugget in slot 5. The empty bucket stacks to 16.
+
+A full bucket in the crafting grid on its own gives the empty bucket back.
+
+<!-- IMAGE: recipe -->
+
+## Water
+- Right click a **water source** to fill it, right click again to pour the water out, like a vanilla bucket.
+- It works with **cauldrons**: fill a cauldron, or take the water from a full one.
+- In a **dispenser**, an empty wooden bucket scoops up the water in front of it and a full one pours it out.
+
+## Lava
+A wooden bucket can't hold lava: it **burns up** with a puff of smoke, in your hand or in a dispenser.
+
+## Milking
+- Right click a grown **cow**, **goat** or **mooshroom** with an empty wooden bucket to get a **Wooden Milk Bucket**.
+- Each animal can be milked with the wooden bucket **once per Minecraft day**. If you try too early, it lets you know it's not happy.
+- Milk in a wooden bucket can't be drunk or poured out. It is for making cheese.
+- The vanilla bucket milks as usual (see Config below).
+- Dispensers do not milk animals.
+
+## Setting it down
+- **Sneak + right click** a block to set the bucket down as a decoration, water or milk included. It turns in 8 directions, so it can stand at an angle too.
+- **Sneak + right click with an empty hand** picks it back up, with what's inside.
+- A **shovel** empties a placed bucket.
+- **Rain** slowly fills an empty bucket standing under the open sky.
+- Breaking a placed bucket drops the **empty** bucket.
+
+<!-- IMAGE: a few placed buckets, one at an angle -->
+
+## Config
+`config/zedds_woodenbucket-common.toml`, or in game: **Mods** → **Zedd's: Wooden Bucket** → **Config**.
+
+| Option | Default | What it does |
+|---|---|---|
+| `vanillaBucketMilking` | `false` | Off: the vanilla bucket milks as in vanilla (no waiting), and only wooden bucket milk works for cheese making. On: the vanilla bucket has to wait a day per animal too (the wait is shared with the wooden bucket), and vanilla milk can be used for cheese making as well. |
+
+## Datapacks
+The animals the Wooden Bucket can milk are in the entity type tag `#zedds_woodenbucket:milkable`.
