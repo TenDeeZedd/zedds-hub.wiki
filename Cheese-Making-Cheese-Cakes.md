@@ -1,6 +1,6 @@
 Three cheese cakes, all made from **Cheese** and eaten slice by slice.
 
-<!-- IMAGE: the three cakes placed -->
+<table align="center"><tr><td align="center"><img src="images/cheese-making/cheese-cake-render.png" width="200" alt="Cheese Cake"><br>Cheese Cake</td><td align="center"><img src="images/cheese-making/sweet-berry-cheese-cake-render.png" width="200" alt="Sweet Berry Cheese Cake"><br>Sweet Berry Cheese Cake</td><td align="center"><img src="images/cheese-making/glow-berry-cheese-cake-render.png" width="200" alt="Glow Berry Cheese Cake"><br>Glow Berry Cheese Cake</td></tr></table>
 
 | Cake | Recipe (top / middle / bottom row) | Slice |
 |---|---|---|

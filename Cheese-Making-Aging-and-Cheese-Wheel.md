@@ -5,12 +5,12 @@
 
 <p align="center"><img src="images/cheese-making/cheese-form-recipe.png" alt="Cheese Form recipe: iron nuggets in slots 1, 2 and 3, wooden slabs in slots 4, 5 and 6"></p>
 
-<!-- IMAGE: empty and filled form -->
+<table align="center"><tr><td align="center"><img src="images/cheese-making/cheese-form-render.png" width="240" alt="Cheese Form"><br>Cheese Form</td><td align="center"><img src="images/cheese-making/form-with-cheese-render.png" width="240" alt="Filled Cheese Form"><br>Filled Cheese Form</td></tr></table>
 
 ## Aging
 A young cheese ripens on its own, in two visible stages, and then turns into a **Cheese Wheel**. It takes roughly **1.5 to 2.5 Minecraft days**, a bit different for every cheese.
 
-<!-- IMAGE: stage 1, stage 2, ripe wheel -->
+<table align="center"><tr><td align="center"><img src="images/cheese-making/cheese-stage1-render.png" width="200" alt="Young cheese"><br>Young cheese</td><td align="center"><img src="images/cheese-making/cheese-stage2-render.png" width="200" alt="Aging cheese"><br>Aging cheese</td><td align="center"><img src="images/cheese-making/cheese-render.png" width="200" alt="Ripe Cheese Wheel"><br>Ripe Cheese Wheel</td></tr></table>
 
 What it likes and what it doesn't (checked within **2 blocks** in every direction):
 
@@ -39,4 +39,4 @@ A ripe wheel no longer changes.
 
 <p align="center"><img src="images/cheese-making/cheese-recipe.png" alt="4 Cheese from 1 Cheese Wheel"></p>
 
-<!-- IMAGE: a wheel with a missing quarter -->
+<p align="center"><img src="images/cheese-making/cheese-without-quarter-render.png" width="240" alt="A Cheese Wheel with one quarter cut off"></p>

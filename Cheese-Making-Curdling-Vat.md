@@ -1,6 +1,6 @@
 The **Curdling Vat** is a ceramic vat where milk turns into cheese curds. It comes in two looks: **Curdling Vat** (bricks) and **Nether Curdling Vat** (nether bricks). Both work the same, except with lava (see below).
 
-<!-- IMAGE: both vats side by side -->
+<table align="center"><tr><td align="center"><img src="images/cheese-making/curdling-vat-render.png" width="240" alt="Curdling Vat"><br>Curdling Vat</td><td align="center"><img src="images/cheese-making/nether-curdling-vat-render.png" width="240" alt="Nether Curdling Vat"><br>Nether Curdling Vat</td></tr></table>
 
 ## Crafting and placing
 - **Curdling Vat:** 7 bricks, placed like a bucket (all slots but the top middle and the center).
@@ -22,7 +22,7 @@ The **Curdling Vat** is a ceramic vat where milk turns into cheese curds. It com
 
 A vanilla milk bucket does not fit in the vat by default. That can be changed in the [Wooden Bucket config](Wooden-Bucket#config).
 
-<!-- IMAGE: the vat in each stage: 1-3 layers of milk, cooking, finished curds -->
+<table align="center"><tr><td align="center"><img src="images/cheese-making/curdling-vat-milk-render.png" width="240" alt="Full of milk"><br>Full of milk</td><td align="center"><img src="images/cheese-making/curdling-vat-curds-render.png" width="240" alt="Finished curds"><br>Finished curds</td></tr></table>
 
 ## Water
 The vat also works as a simple water container, like a cauldron:
@@ -33,6 +33,8 @@ The vat also works as a simple water container, like a cauldron:
 - **dripping dripstone** above it fills it too.
 
 Water cannot be cooked. Milk and water never mix.
+
+<p align="center"><img src="images/cheese-making/curdling-vat-water-render.png" width="240" alt="Curdling Vat full of water"></p>
 
 ## Emptying
 A **shovel** empties the vat at any time, whatever is inside.

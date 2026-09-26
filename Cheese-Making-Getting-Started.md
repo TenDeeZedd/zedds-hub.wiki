@@ -14,14 +14,14 @@ Craft a **Curdling Vat** from 7 bricks (a bucket shape), or a **Nether Curdling 
 
 <p align="center"><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
 
-<!-- IMAGE: the placed vat -->
+<p align="center"><img src="images/cheese-making/curdling-vat-render.png" width="240" alt="Curdling Vat"></p>
 
 ## 4. Fill it and stir
 1. Pour **3 wooden buckets of milk** into the vat (one layer each).
 2. Add **1 bone meal**. It stands in for the rennet that curdles real milk.
 3. Stir the full vat **3 times with a stick**.
 
-<!-- IMAGE: vat with milk, stirring -->
+<p align="center"><img src="images/cheese-making/curdling-vat-milk-render.png" width="240" alt="Curdling Vat full of milk"></p>
 
 ## 5. Heat it
 Put a **heat source** within 2 blocks of the vat, in any direction, even through a wall or a floor:
@@ -34,7 +34,7 @@ When the bubbling stops and the vat shows the finished curds, click it with an e
 
 <p align="center"><img src="images/cheese-making/cheese-form-recipe.png" alt="Cheese Form recipe: iron nuggets in slots 1, 2 and 3, wooden slabs in slots 4, 5 and 6"></p>
 
-<!-- IMAGE: filled form -->
+<p align="center"><img src="images/cheese-making/form-with-cheese-render.png" width="240" alt="Filled Cheese Form"></p>
 
 ## 7. Let it age
 Click a solid block with the **Filled Cheese Form** to set the young cheese down. Then leave it alone:
