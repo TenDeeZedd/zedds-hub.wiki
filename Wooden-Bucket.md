@@ -1,5 +1,7 @@
 **Zedd's: Wooden Bucket** adds a simple wooden bucket for water and milk.
 
+<p align="center"><img src="images/wooden-bucket/wooden-bucket-web-banner.png" alt="Zedd's: Wooden Bucket"></p>
+
 > **You don't need to install it.** The Wooden Bucket is a small shared mod that comes **bundled inside other Zedd's mods** (currently [Zedd's: Cheese Making](Cheese-Making)). It shows up in your mod list as its own mod, but it is already in the jar of the mod you downloaded. With several Zedd's mods installed, the game loads just one copy, so there is always only one wooden bucket.
 
 <table align="center"><tr><td align="center"><img src="images/wooden-bucket/empty-wooden-bucket-render.png" width="200" alt="Wooden Bucket"><br>Wooden Bucket</td><td align="center"><img src="images/wooden-bucket/water-wooden-bucket-render.png" width="200" alt="Wooden Water Bucket"><br>Wooden Water Bucket</td><td align="center"><img src="images/wooden-bucket/milk-wooden-bucket-render.png" width="200" alt="Wooden Milk Bucket"><br>Wooden Milk Bucket</td></tr></table>
