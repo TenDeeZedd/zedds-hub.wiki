@@ -4,6 +4,7 @@
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
+- **Download:** [Modrinth](https://modrinth.com/mod/zedds-wooden-bucket)
 - **Requires:** nothing else.
 
 > **Playing another Zedd's mod?** Mods that need the Wooden Bucket (currently [Zedd's: Cheese Making](Cheese-Making)) already have it **bundled inside**, so you don't need to install it separately. It shows up in your mod list as its own mod. If you install it on its own as well, or have several Zedd's mods, the game loads just one copy (the newest), so there is always only one wooden bucket.

@@ -4,6 +4,7 @@
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
+- **Download:** [Modrinth](https://modrinth.com/mod/zedds-cheese-making)
 - **Requires:** nothing else. [Zedd's: Wooden Bucket](Wooden-Bucket) is bundled inside the mod and loads by itself.
 
 ## What's in it

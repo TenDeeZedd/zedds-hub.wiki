@@ -8,10 +8,10 @@ I want to make interesting mods with a style of their own, built around how you 
 
 ## The mods
 
-| Mod | What it adds | Minecraft |
-|---|---|---|
-| **[Zedd's: Cheese Making](Cheese-Making)** | Real cheese making: curdling vats, cheese forms, cheese that ages in your cellar, cheese cakes, and mice that come for it. | 1.21.1 (NeoForge) |
-| **[Zedd's: Wooden Bucket](Wooden-Bucket)** | A simple wooden bucket for water and milk, which you can also set down as a decoration. Available **on its own**, and **bundled** with the Zedd's mods that need it. | 1.21.1 (NeoForge) |
+| Mod | What it adds | Minecraft | Download |
+|---|---|---|---|
+| **[Zedd's: Cheese Making](Cheese-Making)** | Real cheese making: curdling vats, cheese forms, cheese that ages in your cellar, cheese cakes, and mice that come for it. | 1.21.1 (NeoForge) | [Modrinth](https://modrinth.com/mod/zedds-cheese-making) |
+| **[Zedd's: Wooden Bucket](Wooden-Bucket)** | A simple wooden bucket for water and milk, which you can also set down as a decoration. Available **on its own**, and **bundled** with the Zedd's mods that need it. | 1.21.1 (NeoForge) | [Modrinth](https://modrinth.com/mod/zedds-wooden-bucket) |
 
 You're welcome to use Zedd's mods in **modpacks, videos, streams and screenshots**. For anything else, see the [license](https://github.com/TenDeeZedd/zedds-hub/blob/main/MOD-LICENSE.md).
 
