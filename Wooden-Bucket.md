@@ -1,13 +1,17 @@
-**Zedd's: Wooden Bucket** adds a simple wooden bucket for water and milk.
+**Zedd's: Wooden Bucket** is a simple wooden bucket for water and milk, which you can also set down as a decorative block. It works as a mod of its own, and it is also a shared part of other Zedd's mods.
 
 <p align="center"><img src="images/wooden-bucket/wooden-bucket-web-banner.png" alt="Zedd's: Wooden Bucket"></p>
 
-> **You don't need to install it.** The Wooden Bucket is a small shared mod that comes **bundled inside other Zedd's mods** (currently [Zedd's: Cheese Making](Cheese-Making)). It shows up in your mod list as its own mod, but it is already in the jar of the mod you downloaded. With several Zedd's mods installed, the game loads just one copy, so there is always only one wooden bucket.
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Requires:** nothing else.
+
+> **Playing another Zedd's mod?** Mods that need the Wooden Bucket (currently [Zedd's: Cheese Making](Cheese-Making)) already have it **bundled inside**, so you don't need to install it separately. It shows up in your mod list as its own mod. If you install it on its own as well, or have several Zedd's mods, the game loads just one copy (the newest), so there is always only one wooden bucket.
 
 <table align="center"><tr><td align="center"><img src="images/wooden-bucket/empty-wooden-bucket-render.png" width="200" alt="Wooden Bucket"><br>Wooden Bucket</td><td align="center"><img src="images/wooden-bucket/water-wooden-bucket-render.png" width="200" alt="Wooden Water Bucket"><br>Wooden Water Bucket</td><td align="center"><img src="images/wooden-bucket/milk-wooden-bucket-render.png" width="200" alt="Wooden Milk Bucket"><br>Wooden Milk Bucket</td></tr></table>
 
 ## Crafting
-**Wooden Bucket:** wooden slabs in slots 4, 6 and 8, an iron nugget in slot 5. The empty bucket stacks to 16.
+**Wooden Bucket:** 3 wooden slabs in a U shape with an iron nugget in the middle. The empty bucket stacks to 16.
 
 A full bucket in the crafting grid on its own gives the empty bucket back.
 
