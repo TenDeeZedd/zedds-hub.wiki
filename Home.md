@@ -21,6 +21,6 @@ Found a bug, or have an idea for something better or something new? Tell me on t
 
 1. Pick a form: **Bug report** for anything broken, **Suggestion** for an idea.
 2. Choose which mod it is about (for an idea, it can also be *a new mod*).
-3. Fill in the rest and submit. You don't need to add any labels, the form sorts your post by itself.
+3. Fill in the rest and submit.
 
 More on each: **[Reporting a Bug](Reporting-a-Bug)** and **[Suggesting an Idea](Suggesting-an-Idea)**.

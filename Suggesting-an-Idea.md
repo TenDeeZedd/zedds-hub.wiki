@@ -13,4 +13,4 @@ Pick **Suggestion** and fill in the form:
 - **why**: what it would make better or more fun,
 - a sketch, a screenshot or an example from another mod helps.
 
-You don't need to add any labels, the form does that for you. I read every idea, but I can't promise to make all of them.
+I read every idea, but I can't promise to make all of them.
