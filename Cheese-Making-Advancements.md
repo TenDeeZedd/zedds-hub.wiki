@@ -13,7 +13,7 @@ The mod has its own advancement tab, **Zedd's: Cheese Making**. The main line fo
 | **Stir It Up** | Stir the vat three times with a stick |
 | **Curds Away!** *(goal)* | Scoop the finished curds with a Cheese Form |
 | **Into the Cellar** | Set a young cheese down |
-| **Say Cheese!** *(goal)* | Get a Cheese Wheel |
+| **Say Cheese!** *(goal)* | Age a cheese until it is ripe (get a Cheese Wheel) |
 | **A Cut Above** | Get a piece of Cheese |
 | **The Cake Is Not a Lie** | Make any Cheese Cake |
 

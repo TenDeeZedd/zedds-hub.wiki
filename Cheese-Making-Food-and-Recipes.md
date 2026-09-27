@@ -1,6 +1,4 @@
 ## Recipes
-Slots are counted 1 to 9, left to right, top to bottom. Shaped recipes can be placed anywhere in the grid.
-
 Recipes show up in your **recipe book** as you go: a Curdling Vat once you have a brick, a Cheese Form once you have a vat, cheese cakes once you have a piece of cheese, and so on.
 
 <p align="center"><b>Curdling Vat</b><br><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
