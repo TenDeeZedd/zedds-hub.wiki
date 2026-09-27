@@ -1,6 +1,6 @@
-Have an idea for one of the mods, or for a whole new one? Tell me on the **[issue tracker](https://github.com/TenDeeZedd/zedds-hub/issues/new/choose)**. You need a free GitHub account.
+Have an idea for one of the mods? Tell me on the **[issue tracker](https://github.com/TenDeeZedd/zedds-hub/issues/new/choose)**. You need a free GitHub account.
 
-Ideas can be anything: a new block, item or mob, a change that would make something more fun or less fiddly, better balance, or a mod you would like to see.
+Ideas can be anything: a new block, item or mob, a change that would make something more fun or less fiddly or better balance.
 
 ## Before you post
 1. **Search** the [existing issues](https://github.com/TenDeeZedd/zedds-hub/issues?q=is%3Aissue): maybe someone had the same idea. If so, add your thoughts there instead of opening a new one.
@@ -8,7 +8,7 @@ Ideas can be anything: a new block, item or mob, a change that would make someth
 
 ## A good suggestion
 Pick **Suggestion** and fill in the form:
-- **which mod** it is for, or *a new mod*,
+- **which mod** it is for,
 - **the idea**: what you'd like to see and how it would work in the game,
 - **why**: what it would make better or more fun,
 - a sketch, a screenshot or an example from another mod helps.
