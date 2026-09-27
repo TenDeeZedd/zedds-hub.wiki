@@ -13,9 +13,14 @@ I want to make interesting mods with a style of their own, built around how you 
 | **[Zedd's: Cheese Making](Cheese-Making)** | Real cheese making: curdling vats, cheese forms, cheese that ages in your cellar, cheese cakes, and mice that come for it. | 1.21.1 (NeoForge) |
 | **[Zedd's: Wooden Bucket](Wooden-Bucket)** | A wooden bucket for water and milk, with milking and more. It comes **bundled with the other Zedd's mods**, you never install it on its own. | 1.21.1 (NeoForge) |
 
-## Where to start
-- New to cheese making? Read **[Getting Started](Cheese-Making-Getting-Started)**, it walks you from the first bucket of milk to your first cheese cake.
-- Looking for a recipe? See **[Food & Recipes](Cheese-Making-Food-and-Recipes)**.
-- Something broken, or an idea? See **[Reporting a Bug](Reporting-a-Bug)**.
+## Finding your way
+Everything you need is in the **sidebar on the right**: each mod has its own pages on how it works, its recipes, config and more.
 
-Use the sidebar on the right to find every page.
+## Problems and ideas
+Found a bug, or have an idea for something better or something new? Tell me on the **[issue tracker](https://github.com/TenDeeZedd/zedds-hub/issues/new/choose)**. You need a free GitHub account.
+
+1. Pick a form: **Bug report** for anything broken, **Suggestion** for an idea.
+2. Choose which mod it is about (for an idea, it can also be *a new mod*).
+3. Fill in the rest and submit. You don't need to add any labels, the form sorts your post by itself.
+
+More on each: **[Reporting a Bug](Reporting-a-Bug)** and **[Suggesting an Idea](Suggesting-an-Idea)**.

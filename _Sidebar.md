@@ -18,3 +18,4 @@
 
 **Help**
 - [Reporting a Bug](Reporting-a-Bug)
+- [Suggesting an Idea](Suggesting-an-Idea)
