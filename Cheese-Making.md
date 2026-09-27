@@ -28,4 +28,4 @@ The full walkthrough is on **[Getting Started](Cheese-Making-Getting-Started)**.
 <p align="center"><img src="images/cheese-making/cellar-screen2.png" alt="A cheese workshop: brick and nether brick curdling vats over lava, wooden buckets and a cheese wheel"></p>
 
 ## Good to know
-- Almost everything can be tweaked with datapacks: heat and cold sources, what curdles the milk, what waxes a cheese, how long aging takes. See **[Datapacks & Tags](Cheese-Making-Datapacks-and-Tags)**.
+Some things can be tweaked with datapacks: heat and cold sources, what curdles the milk, what waxes a cheese, how long aging takes. See **[Datapacks & Tags](Cheese-Making-Datapacks-and-Tags)**.
