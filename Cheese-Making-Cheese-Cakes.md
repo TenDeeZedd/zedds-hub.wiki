@@ -20,7 +20,6 @@ Three cheese cakes, all made from **Cheese** and eaten slice by slice.
 <p align="center"><img src="images/cheese-making/cheese-cake-slice-recipe.png" alt="4 Cheese Cake Slices from 1 Cheese Cake"></p>
 
 - Sneak + right click with an **empty hand** takes a **whole** cake back into your inventory.
-- A cake is delicate: breaking it gives **nothing**, unless it is still whole and you use a tool with **Silk Touch**.
-- Water washes it away, and it breaks if the block under it disappears.
+- Break a **whole** cake with your **bare hand** and you get it back as well. Anything else (a tool, a piston, an explosion, water, losing the block below) destroys it for good, and so does breaking a cake that has been cut into.
 
 All three cakes are equally filling, they only look (and taste) different. See [Food & Recipes](Cheese-Making-Food-and-Recipes) for the numbers.

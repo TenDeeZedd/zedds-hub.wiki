@@ -33,7 +33,7 @@ A ripe wheel no longer changes.
 
 - **Slicing:** hit it with an **axe or a sword** to cut off the quarter you clicked. Each quarter drops a piece of **Cheese**. The last quarter removes the block.
 - **Picking up:** sneak + right click with an **empty hand** takes a **whole** wheel into your inventory. A cut wheel can't be picked up.
-- **Breaking:** break a whole wheel in any way and you get it back as an item. A wheel that has been cut into is lost.
+- **Breaking:** break a whole wheel with your **bare hand** and you get it back as an item. Anything else (a tool, a piston, an explosion, water, losing the block below) destroys it for good, and so does breaking a wheel that has been cut into.
 - **Crafting:** a Cheese Wheel in the crafting grid gives **4 Cheese**.
 - A Cheese Wheel item stacks to 16 and can be placed again.
 
