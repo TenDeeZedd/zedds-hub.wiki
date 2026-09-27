@@ -5,7 +5,7 @@ The **Curdling Vat** is a ceramic vat where milk turns into cheese curds. It com
 ## Crafting and placing
 - **Curdling Vat:** 7 bricks, placed like a bucket (all slots but the top middle and the center).
 - **Nether Curdling Vat:** the same with nether bricks.
-- It needs a **solid block** under it and faces you when placed. If the block under it disappears, the vat falls and breaks.
+- It faces you when placed. Like a cauldron, it doesn't need anything under it, so you can set it right on top of a campfire or hang it over fire or lava.
 
 <p align="center"><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
 <p align="center"><img src="images/cheese-making/nether-curdling-vat-recipe.png" alt="Nether Curdling Vat recipe: nether bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
@@ -51,4 +51,3 @@ Whatever is inside is always lost.
 | Hit by an arrow or another projectile | 2 to 4 bricks |
 | Pushed by a piston | 2 to 4 bricks |
 | Explosion | nothing |
-| The block under it disappears | 2 to 4 bricks |

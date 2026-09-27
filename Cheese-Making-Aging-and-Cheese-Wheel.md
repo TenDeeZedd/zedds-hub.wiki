@@ -1,7 +1,7 @@
 ## The Cheese Form
 - **Cheese Form:** 3 iron nuggets over 3 wooden slabs. Stacks.
 - Click a **finished** [Curdling Vat](Cheese-Making-Curdling-Vat) with it to get a **Filled Cheese Form** (does not stack).
-- Click a solid block with the Filled Cheese Form to set down a **young cheese**. The form comes back empty.
+- Click a solid block, or the top of a fence or a wall, with the Filled Cheese Form to set down a **young cheese**. The form comes back empty.
 
 <p align="center"><img src="images/cheese-making/cheese-form-recipe.png" alt="Cheese Form recipe: iron nuggets in slots 1, 2 and 3, wooden slabs in slots 4, 5 and 6"></p>
 
@@ -31,6 +31,7 @@ Click a young cheese with **honeycomb** to wax it. It stops aging **forever** an
 ## The Cheese Wheel
 A ripe wheel no longer changes.
 
+- **Placing:** a wheel can stand on a solid block, a fence or a wall, the same as a young cheese.
 - **Slicing:** hit it with an **axe or a sword** to cut off the quarter you clicked. Each quarter drops a piece of **Cheese**. The last quarter removes the block.
 - **Picking up:** sneak + right click with an **empty hand** takes a **whole** wheel into your inventory. A cut wheel can't be picked up.
 - **Breaking:** break a whole wheel with your **bare hand** and you get it back as an item. Anything else (a tool, a piston, an explosion, water, losing the block below) destroys it for good, and so does breaking a wheel that has been cut into.

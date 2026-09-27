@@ -13,7 +13,7 @@ Three cheese cakes, all made from **Cheese** and eaten slice by slice.
 <p align="center"><img src="images/cheese-making/glow-berry-cheese-cake-recipe.png" alt="Glow Berry Cheese Cake recipe: glow berries, sugar, glow berries in the top row, cheese in the middle row, wheat in the bottom row"></p>
 
 ## Using a cake
-- Place it on a **solid block**.
+- Place it on a **solid block**, a **fence** or a **wall**.
 - Cut it with an **axe or a sword**: each quarter you click drops a **slice** you can eat. A whole cake is 4 slices.
 - Or put a **whole cake** in the crafting grid to get all **4 slices** at once:
 

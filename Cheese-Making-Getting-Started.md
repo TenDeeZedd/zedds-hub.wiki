@@ -10,7 +10,7 @@ Right click a **cow**, **goat** or **mooshroom** with the empty wooden bucket. Y
 Each animal can be milked with the wooden bucket **once per Minecraft day**. Try too early and it complains.
 
 ## 3. Build a Curdling Vat
-Craft a **Curdling Vat** from 7 bricks (a bucket shape), or a **Nether Curdling Vat** from 7 nether bricks. Place it on a solid block.
+Craft a **Curdling Vat** from 7 bricks (a bucket shape), or a **Nether Curdling Vat** from 7 nether bricks, and place it.
 
 <p align="center"><img src="images/cheese-making/curdling-vat-recipe.png" alt="Curdling Vat recipe: bricks in slots 1, 3, 4, 6, 7, 8 and 9"></p>
 
@@ -25,7 +25,7 @@ Craft a **Curdling Vat** from 7 bricks (a bucket shape), or a **Nether Curdling 
 
 ## 5. Heat it
 Put a **heat source** within 2 blocks of the vat, in any direction, even through a wall or a floor:
-fire, a lit campfire, lava, a magma block or a lava cauldron. In the Nether, the vat is always warm enough.
+fire, a lit campfire, lava, a magma block or a lava cauldron. The vat can also sit right on top of a campfire. In the Nether, the vat is always warm enough.
 
 The vat starts to bubble. Cooking takes **3 to 6 minutes**. If the heat goes away, it just waits.
 
@@ -37,7 +37,7 @@ When the bubbling stops and the vat shows the finished curds, click it with an e
 <p align="center"><img src="images/cheese-making/form-with-cheese-render.png" width="240" alt="Filled Cheese Form"></p>
 
 ## 7. Let it age
-Click a solid block with the **Filled Cheese Form** to set the young cheese down. Then leave it alone:
+Click a solid block (or the top of a fence or a wall) with the **Filled Cheese Form** to set the young cheese down. Then leave it alone:
 - it ages **only in the dark** (light level 7 or less), a cellar is ideal,
 - **ice** nearby makes it ripen faster, **heat** makes it slower,
 - after roughly **2 Minecraft days** it turns into a ripe **Cheese Wheel**.
