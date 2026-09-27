@@ -13,6 +13,8 @@ I want to make interesting mods with a style of their own, built around how you 
 | **[Zedd's: Cheese Making](Cheese-Making)** | Real cheese making: curdling vats, cheese forms, cheese that ages in your cellar, cheese cakes, and mice that come for it. | 1.21.1 (NeoForge) |
 | **[Zedd's: Wooden Bucket](Wooden-Bucket)** | A simple wooden bucket for water and milk, which you can also set down as a decoration. Available **on its own**, and **bundled** with the Zedd's mods that need it. | 1.21.1 (NeoForge) |
 
+You're welcome to use Zedd's mods in **modpacks, videos, streams and screenshots**. For anything else, see the [license](https://github.com/TenDeeZedd/zedds-hub/blob/main/MOD-LICENSE.md).
+
 ## Finding your way
 Everything you need is in the **sidebar on the right**: each mod has its own pages on how it works, its recipes, config and more.
 
