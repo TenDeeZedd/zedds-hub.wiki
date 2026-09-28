@@ -1,4 +1,4 @@
-**Zedd's: Wooden Bucket** is a simple wooden bucket for water and milk, which you can also set down as a decorative block. It works as a mod of its own, and it is also a shared part of other Zedd's mods.
+**Zedd's: Wooden Bucket** is a simple wooden bucket for water, milk and other mods' liquids, which you can also set down as a decorative block. It works as a mod of its own, and it is also a shared part of other Zedd's mods.
 
 <p align="center"><img src="images/wooden-bucket/wooden-bucket-web-banner.png" alt="Zedd's: Wooden Bucket"></p>
 
@@ -18,13 +18,15 @@ A full bucket in the crafting grid on its own gives the empty bucket back.
 
 <p align="center"><img src="images/wooden-bucket/wooden-bucket-recipe.png" alt="Wooden Bucket recipe: wooden slabs in slots 4, 6 and 8, an iron nugget in slot 5"></p>
 
-## Water
+## Water and other liquids
 - Right click a **water source** to fill it, right click again to pour the water out, like a vanilla bucket.
 - It works with **cauldrons**: fill a cauldron, or take the water from a full one.
-- In a **dispenser**, an empty wooden bucket scoops up the water in front of it and a full one pours it out.
+- In a **dispenser**, an empty wooden bucket scoops up the liquid in front of it and a full one pours it out.
+- It also holds **liquids from other mods**, as long as they are not hot: it becomes a *Wooden Bucket of* that liquid (honey, oil...), and pours it out again the same way.
+- **Tanks and pipes** of other mods can fill and empty it, one bucket at a time.
 
-## Lava
-A wooden bucket can't hold lava: it **burns up** with a puff of smoke, in your hand or in a dispenser.
+## Lava and anything hot
+A wooden bucket can't hold lava or any other **hot** liquid (molten metals and the like): it **burns up** with a puff of smoke, in your hand or in a dispenser.
 
 ## Milking
 - Right click a grown **cow**, **goat** or **mooshroom** with an empty wooden bucket to get a **Wooden Milk Bucket**.
@@ -33,8 +35,8 @@ A wooden bucket can't hold lava: it **burns up** with a puff of smoke, in your h
 - The vanilla bucket milks as usual (see Config below).
 
 ## Setting it down
-- **Sneak + right click** a block to set the bucket down as a decoration, water or milk included. It turns in 8 directions, so it can stand at an angle too.
-- **Sneak + right click with an empty hand** picks it back up, with what's inside.
+- **Sneak + right click** a block to set the bucket down as a decoration, with whatever is inside. It turns in 8 directions, so it can stand at an angle too.
+- **Sneak + right click with an empty hand** picks it back up, exactly as it was.
 - A **shovel** empties a placed bucket.
 - **Rain** slowly fills an empty bucket standing under the open sky.
 - Breaking a placed bucket drops the **empty** bucket.
@@ -49,4 +51,8 @@ A wooden bucket can't hold lava: it **burns up** with a puff of smoke, in your h
 | `vanillaBucketMilking` | `false` | Off: the vanilla bucket milks as in vanilla (no waiting), and only wooden bucket milk works for cheese making. On: the vanilla bucket has to wait a day per animal too (the wait is shared with the wooden bucket), and vanilla milk can be used for cheese making as well. |
 
 ## Datapacks
-The animals the Wooden Bucket can milk are in the entity type tag `#zedds_woodenbucket:milkable`.
+| Tag | What it does |
+|---|---|
+| `#zedds_woodenbucket:milkable` (entity types) | the animals the Wooden Bucket can milk: cow, mooshroom, goat |
+| `#zedds_woodenbucket:holdable` (fluids) | liquids it always holds, even hot ones (empty by default) |
+| `#zedds_woodenbucket:unholdable` (fluids) | liquids it never holds, even cold ones (empty by default) |
